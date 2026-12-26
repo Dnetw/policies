@@ -16,10 +16,6 @@ here, so every file keeps its path once published.
 
 Security policy for all extensions: [extensions/security.md](extensions/security.md).
 
-Each page is also served at
-`https://dnetw.github.io/policies/extensions/<name>/privacy.html`, the URL to
-give a store listing.
-
 ## Adding a product
 
 1. Copy [templates/extension-privacy.md](templates/extension-privacy.md) to
