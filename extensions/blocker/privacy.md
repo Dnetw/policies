@@ -28,4 +28,4 @@ and no network requests made by the extension itself.
 
 ## Contact
 
-Questions: noeldiaz@gmail.com
+Questions: support@dnetw.com

@@ -14,7 +14,7 @@ that discloses the problem before it can be fixed.
 
 - **Preferred:** GitHub's private vulnerability reporting — the **Security** tab
   → **Report a vulnerability** ([Security Advisories][advisories]).
-- **Email:** noeldiaz@gmail.com
+- **Email:** support@dnetw.com
 
 Helpful to include:
 
