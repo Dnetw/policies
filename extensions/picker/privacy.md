@@ -90,5 +90,4 @@ Any changes will be reflected in this file with an updated date.
 
 ## Contact
 
-Questions about this policy: open an issue at
-<https://github.com/Dnetw/policies/issues>.
+Questions: support@dnetw.com
