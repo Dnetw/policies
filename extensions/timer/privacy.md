@@ -14,3 +14,7 @@ Sync is optional and off by default. It can carry display and alert settings, ch
 - Closing a page discards unsaved edits held for retry. Clearing running timers or uninstalling the extension can stop alerts.
 
 Timer uses storage and alarms. System notifications can be turned off in Settings. Chromium packages use an offscreen document for sound. Browser support, sleep, volume and system settings can affect delivery.
+
+## Contact
+
+Questions: support@dnetw.com

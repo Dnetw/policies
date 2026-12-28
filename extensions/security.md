@@ -57,4 +57,8 @@ Out of scope / by design:
 - Findings in third-party browser APIs themselves (report those to the browser
   vendor).
 
+## Contact
+
+Questions: support@dnetw.com
+
 [advisories]: https://github.com/Dnetw/policies/security/advisories/new
