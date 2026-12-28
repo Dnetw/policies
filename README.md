@@ -1,6 +1,6 @@
-# Dnetw policies
+# DNETw policies
 
-Public privacy and security policies for Dnetw products. Store listings link
+Public privacy and security policies for DNETw products. Store listings link
 here, so every file keeps its path once published.
 
 ## Browser extensions

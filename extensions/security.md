@@ -1,6 +1,6 @@
 # Security Policy
 
-The Dnetw browser extensions are Blocker, Picker, QRmaker, Refresher, Screener and Timer.
+The DNETw browser extensions are Blocker, Picker, QRmaker, Refresher, Screener and Timer.
 They use extension storage and optional browser-account sync. QRmaker and
 Screener also use IndexedDB. Screener can submit images, metadata and credentials
 to configured ticket endpoints. QRmaker can fetch authorized remote images.
