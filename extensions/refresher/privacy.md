@@ -1,6 +1,6 @@
 # Privacy Policy — Refresher
 
-Updated December 12, 2026
+Updated December 27, 2026
 
 Refresher does **not** collect, transmit, sell, or share any personal data.
 
@@ -9,7 +9,7 @@ Refresher does **not** collect, transmit, sell, or share any personal data.
 Refresher keeps the following information on this device.
 
 - Live tab identifiers and titles in session storage where supported. Inactive interval suggestions are local. They require explicit reconnection and may be forgotten individually. Older profiles can retain inactive target records. Scroll restoration and its site grant stay on this device.
-- Your refresh statistics (count and last-refresh time) per tab.
+- Your refresh statistics (count and last-refresh time) per tab, whether a tab is paused, and why its last refresh was skipped (playing audio, or typing).
 - Your interval and theme (light/dark) preferences.
 
 Reloading a tab contacts the site as a normal page refresh would. Refresher has no developer-operated server, analytics or tracking.
@@ -35,6 +35,11 @@ and no network requests made by the extension itself.
   Refresher keeps a pending scroll position temporarily for the matching reload.
   Enabling the feature requests site access. Turning it off requests removal.
   Review access in browser extension settings if removal fails.
+- **Wait while I'm typing** (optional): when you enable it, Refresher runs a small
+  script on the page just before a refresh, solely to check whether the field you
+  are in has text in it. It does not read, store or send what you typed; the answer
+  is used once to hold back that refresh. It uses the same site access as scroll
+  preservation, which is removed once both options are off.
 
 ## Contact
 
