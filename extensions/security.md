@@ -1,7 +1,8 @@
-# Security Policy
+# DNETw browser extensions security policy
 
-The DNETw browser extensions are Blocker, Picker, QRmaker, Refresher, Screener and Timer.
-They use extension storage and optional browser-account sync. QRmaker and
+Updated December 28, 2026
+
+The DNETw browser extensions use extension storage and optional browser-account sync. QRmaker and
 Screener also use IndexedDB. Screener can submit images, metadata and credentials
 to configured ticket endpoints. QRmaker can fetch authorized remote images.
 Timer keeps running state local. Named collections and alert settings may sync.
@@ -9,23 +10,22 @@ Treat exports and local history as sensitive.
 
 ## Reporting a vulnerability
 
-Please report security issues **privately** — do not open a public issue, since
-that discloses the problem before it can be fixed.
+Please report security problems **privately**. Posting one in public discloses
+it before it can be fixed.
 
-- **Preferred:** GitHub's private vulnerability reporting — the **Security** tab
-  → **Report a vulnerability** ([Security Advisories][advisories]).
 - **Email:** support@dnetw.com
+- **GitHub:** private vulnerability reporting ([Security Advisories][advisories]).
 
 Helpful to include:
 
-- Which extension and version (see its `manifest.json` / the store listing).
+- Which extension and version (shown on its About tab and its store listing).
 - Browser and OS.
 - Steps to reproduce, expected vs. actual behavior, and impact.
 - Any proof-of-concept.
 
-This is a solo, best-effort project — there is no paid bug bounty and no
-guaranteed response time, but reports are taken seriously and acknowledged as
-soon as possible. Coordinated disclosure is appreciated: please give a
+DNETw is a small company. There is no paid bug bounty and no guaranteed
+response time, but reports are taken seriously and acknowledged as soon as
+possible. Coordinated disclosure is appreciated: please give a
 reasonable window to ship a fix before publishing details.
 
 ## Supported versions
@@ -37,9 +37,9 @@ a new version; there are no backported patch releases for older versions.
 
 In scope — anything that lets an extension:
 
-- read, exfiltrate, or transmit user data contrary to its privacy policy;
-- execute remote or injected code (all code is bundled; nothing is remote-loaded);
-- escalate beyond its declared permissions, or abuse an optional host permission
+- Read, exfiltrate, or transmit user data contrary to its privacy policy;
+- Execute remote or injected code (all code is bundled; nothing is remote-loaded);
+- Escalate beyond its declared permissions, or abuse an optional host permission
   granted for one purpose (e.g. Refresher's scroll-preservation access).
 
 Out of scope / by design:

@@ -1,8 +1,8 @@
-# Privacy Policy — Refresher
+# Refresher privacy policy
 
-Updated December 27, 2026
+Updated December 28, 2026
 
-Refresher does **not** collect, transmit, sell, or share any personal data.
+Refresher does **not** collect, sell or share any personal data. Nothing is sent to the developer.
 
 ## What it stores
 
@@ -11,8 +11,6 @@ Refresher keeps the following information on this device.
 - Live tab identifiers and titles in session storage where supported. Inactive interval suggestions are local. They require explicit reconnection and may be forgotten individually. Older profiles can retain inactive target records. Scroll restoration and its site grant stay on this device.
 - Your refresh statistics (count and last-refresh time) per tab, whether a tab is paused, and why its last refresh was skipped (playing audio, or typing).
 - Your interval and theme (light/dark) preferences.
-
-Reloading a tab contacts the site as a normal page refresh would. Refresher has no developer-operated server, analytics or tracking.
 
 ## Sync across devices (optional)
 
@@ -30,6 +28,9 @@ and no network requests made by the extension itself.
 
 ## Permissions
 
+- **Storage**: keeps your settings and each tab's refresh state in the browser.
+- **Alarms**: schedules each refresh.
+- **Tabs**: reads the title of the tabs you choose and reloads them.
 - **Scroll preservation** (optional): when you enable it, Refresher runs a small
   script on the refreshed page solely to read and restore the scroll position.
   Refresher keeps a pending scroll position temporarily for the matching reload.
@@ -40,6 +41,14 @@ and no network requests made by the extension itself.
   are in has text in it. It does not read, store or send what you typed; the answer
   is used once to hold back that refresh. It uses the same site access as scroll
   preservation, which is removed once both options are off.
+
+## Network access
+
+Reloading a tab contacts the site as a normal page refresh would. Refresher has no developer-operated server, analytics or tracking.
+
+## Clearing your data
+
+Stop a tab to end its refreshing. Inactive interval suggestions can be forgotten individually. Removing Refresher from the browser removes what it stored on this device. Anything in your browser account sync, if you turned sync on, is managed in your browser account.
 
 ## Contact
 

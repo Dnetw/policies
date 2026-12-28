@@ -1,42 +1,32 @@
-# Privacy Policy — <Name>
+# NAME privacy policy
 
-Updated <Month D, YYYY>
+Updated MONTH DAY, YEAR
 
-<Name> does **not** collect, transmit, sell, or share any personal data.
-<Name> has no developer-operated server, analytics or tracking.
+NAME does **not** collect, sell or share any personal data. Nothing is sent to the developer.
+
+<!-- Every policy has these sections, with these names, in this order. A section
+     that is specific to one extension (Screener's "Ticket submission") goes after
+     "What it stores". The date is written "Updated Month D, YYYY". -->
 
 ## What it stores
 
-<Name> keeps the following information on this device:
-
-- <each stored item, and where: extension storage, session storage, IndexedDB>
+What is kept on this device, and for how long.
 
 ## Sync across devices (optional)
 
-<Delete this section if the extension has no sync.>
-
-Settings includes an optional **Sync across devices** toggle, **off by
-default**. When it is on, only <the synced settings> are stored in the
-browser's built-in account sync, so the browser roams them to your own account
-on devices where you are signed in. <What always stays local.> The data never
-goes to the developer.
-
-## Network requests
-
-<Either "The extension makes no network requests." or each request: what is
-sent, where, and only when the user asks for it.>
+What roams through the browser account when the toggle is on, and what never does.
 
 ## Permissions
 
-- **<permission>**: <why it is needed, in plain words>.
+Each permission and what it is used for.
 
-This policy applies in every browser the extension is published for (Chrome,
-Edge, Firefox and Safari). Where a browser lacks a feature, the extension does
-less, never more.
+## Network access
 
-## Changes to this policy
+What, if anything, the extension contacts.
 
-Any changes will be reflected in this file with an updated date.
+## Clearing your data
+
+How to remove what it stored.
 
 ## Contact
 
